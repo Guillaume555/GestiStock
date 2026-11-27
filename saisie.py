@@ -36,6 +36,14 @@ def demander_oui_non(message: str) -> bool:
             return False
         print("Réponds par o ou n.")
 
+def demander_texte(message: str) -> str:
+    """demande et redemande un texte tant qu'il est vide"""
+    while True:
+        texte = input(message).strip()
+        if texte:
+            return texte
+        print("Ce champ ne peut pas être vide.")
+
 
 
 if __name__ == "__main__":
