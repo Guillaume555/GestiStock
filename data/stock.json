@@ -1,0 +1,42 @@
+[
+    {
+        "reference": "CAF-001",
+        "nom": "Café moulu 250 g",
+        "categorie": "Épicerie",
+        "prix": 4.9,
+        "quantite": 30,
+        "seuil_alerte": 10
+    },
+    {
+        "reference": "THE-002",
+        "nom": "Thé vert bio 100 g",
+        "categorie": "Épicerie",
+        "prix": 6.5,
+        "quantite": 20,
+        "seuil_alerte": 5
+    },
+    {
+        "reference": "SAV-004",
+        "nom": "Savon de Marseille",
+        "categorie": "Hygiène",
+        "prix": 3.2,
+        "quantite": 4,
+        "seuil_alerte": 5
+    },
+    {
+        "reference": "DEN-005",
+        "nom": "Dentifrice menthe",
+        "categorie": "Hygiène",
+        "prix": 2.95,
+        "quantite": 24,
+        "seuil_alerte": 8
+    },
+    {
+        "reference": "LES-007",
+        "nom": "Lessive 2 L",
+        "categorie": "Entretien",
+        "prix": 9.9,
+        "quantite": 12,
+        "seuil_alerte": 4
+    }
+]
